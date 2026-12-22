@@ -16,7 +16,7 @@ The API needs a SQL Server connection string named `DefaultConnection`, and `Jwt
 `JwtSecurityKey` settings. Then, from the repo's root:
 
 ```bash
-dotnet ef database update --project Data
+(cd Data && dotnet ef database update)
 dotnet run --project Api --launch-profile https
 dotnet run --project Client --launch-profile https
 ```
